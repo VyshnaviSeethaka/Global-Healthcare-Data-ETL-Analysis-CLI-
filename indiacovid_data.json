@@ -1,0 +1,427 @@
+{
+    "IND": {
+        "location": "India",
+        "data": [
+            {
+                "date": "2023-01-01",
+                "total_cases": 44980000,
+                "new_cases": 100,
+                "total_deaths": 530000,
+                "new_deaths": 1
+            },
+            {
+                "date": "2023-01-02",
+                "total_cases": 44980100,
+                "new_cases": 101,
+                "total_deaths": 530001,
+                "new_deaths": 2
+            },
+            {
+                "date": "2023-01-03",
+                "total_cases": 44980200,
+                "new_cases": 102,
+                "total_deaths": 530002,
+                "new_deaths": 3
+            },
+            {
+                "date": "2023-01-04",
+                "total_cases": 44980300,
+                "new_cases": 103,
+                "total_deaths": 530003,
+                "new_deaths": 1
+            },
+            {
+                "date": "2023-01-05",
+                "total_cases": 44980400,
+                "new_cases": 104,
+                "total_deaths": 530004,
+                "new_deaths": 2
+            },
+            {
+                "date": "2023-01-06",
+                "total_cases": 44980500,
+                "new_cases": 105,
+                "total_deaths": 530005,
+                "new_deaths": 3
+            },
+            {
+                "date": "2023-01-07",
+                "total_cases": 44980600,
+                "new_cases": 106,
+                "total_deaths": 530006,
+                "new_deaths": 1
+            },
+            {
+                "date": "2023-01-08",
+                "total_cases": 44980700,
+                "new_cases": 107,
+                "total_deaths": 530007,
+                "new_deaths": 2
+            },
+            {
+                "date": "2023-01-09",
+                "total_cases": 44980800,
+                "new_cases": 108,
+                "total_deaths": 530008,
+                "new_deaths": 3
+            },
+            {
+                "date": "2023-01-10",
+                "total_cases": 44980900,
+                "new_cases": 109,
+                "total_deaths": 530009,
+                "new_deaths": 1
+            },
+            {
+                "date": "2023-01-11",
+                "total_cases": 44981000,
+                "new_cases": 110,
+                "total_deaths": 530010,
+                "new_deaths": 2
+            },
+            {
+                "date": "2023-01-12",
+                "total_cases": 44981100,
+                "new_cases": 111,
+                "total_deaths": 530011,
+                "new_deaths": 3
+            },
+            {
+                "date": "2023-01-13",
+                "total_cases": 44981200,
+                "new_cases": 112,
+                "total_deaths": 530012,
+                "new_deaths": 1
+            },
+            {
+                "date": "2023-01-14",
+                "total_cases": 44981300,
+                "new_cases": 113,
+                "total_deaths": 530013,
+                "new_deaths": 2
+            },
+            {
+                "date": "2023-01-15",
+                "total_cases": 44981400,
+                "new_cases": 114,
+                "total_deaths": 530014,
+                "new_deaths": 3
+            },
+            {
+                "date": "2023-01-16",
+                "total_cases": 44981500,
+                "new_cases": 115,
+                "total_deaths": 530015,
+                "new_deaths": 1
+            },
+            {
+                "date": "2023-01-17",
+                "total_cases": 44981600,
+                "new_cases": 116,
+                "total_deaths": 530016,
+                "new_deaths": 2
+            },
+            {
+                "date": "2023-01-18",
+                "total_cases": 44981700,
+                "new_cases": 117,
+                "total_deaths": 530017,
+                "new_deaths": 3
+            },
+            {
+                "date": "2023-01-19",
+                "total_cases": 44981800,
+                "new_cases": 118,
+                "total_deaths": 530018,
+                "new_deaths": 1
+            },
+            {
+                "date": "2023-01-20",
+                "total_cases": 44981900,
+                "new_cases": 119,
+                "total_deaths": 530019,
+                "new_deaths": 2
+            },
+            {
+                "date": "2023-01-21",
+                "total_cases": 44982000,
+                "new_cases": 120,
+                "total_deaths": 530020,
+                "new_deaths": 3
+            },
+            {
+                "date": "2023-01-22",
+                "total_cases": 44982100,
+                "new_cases": 121,
+                "total_deaths": 530021,
+                "new_deaths": 1
+            },
+            {
+                "date": "2023-01-23",
+                "total_cases": 44982200,
+                "new_cases": 122,
+                "total_deaths": 530022,
+                "new_deaths": 2
+            },
+            {
+                "date": "2023-01-24",
+                "total_cases": 44982300,
+                "new_cases": 123,
+                "total_deaths": 530023,
+                "new_deaths": 3
+            },
+            {
+                "date": "2023-01-25",
+                "total_cases": 44982400,
+                "new_cases": 124,
+                "total_deaths": 530024,
+                "new_deaths": 1
+            },
+            {
+                "date": "2023-01-26",
+                "total_cases": 44982500,
+                "new_cases": 125,
+                "total_deaths": 530025,
+                "new_deaths": 2
+            },
+            {
+                "date": "2023-01-27",
+                "total_cases": 44982600,
+                "new_cases": 126,
+                "total_deaths": 530026,
+                "new_deaths": 3
+            },
+            {
+                "date": "2023-01-28",
+                "total_cases": 44982700,
+                "new_cases": 127,
+                "total_deaths": 530027,
+                "new_deaths": 1
+            },
+            {
+                "date": "2023-01-29",
+                "total_cases": 44982800,
+                "new_cases": 128,
+                "total_deaths": 530028,
+                "new_deaths": 2
+            },
+            {
+                "date": "2023-01-30",
+                "total_cases": 44982900,
+                "new_cases": 129,
+                "total_deaths": 530029,
+                "new_deaths": 3
+            },
+            {
+                "date": "2023-01-31",
+                "total_cases": 44983000,
+                "new_cases": 130,
+                "total_deaths": 530030,
+                "new_deaths": 1
+            },
+            {
+                "date": "2023-02-01",
+                "total_cases": 44983100,
+                "new_cases": 131,
+                "total_deaths": 530031,
+                "new_deaths": 2
+            },
+            {
+                "date": "2023-02-02",
+                "total_cases": 44983200,
+                "new_cases": 132,
+                "total_deaths": 530032,
+                "new_deaths": 3
+            },
+            {
+                "date": "2023-02-03",
+                "total_cases": 44983300,
+                "new_cases": 133,
+                "total_deaths": 530033,
+                "new_deaths": 1
+            },
+            {
+                "date": "2023-02-04",
+                "total_cases": 44983400,
+                "new_cases": 134,
+                "total_deaths": 530034,
+                "new_deaths": 2
+            },
+            {
+                "date": "2023-02-05",
+                "total_cases": 44983500,
+                "new_cases": 135,
+                "total_deaths": 530035,
+                "new_deaths": 3
+            },
+            {
+                "date": "2023-02-06",
+                "total_cases": 44983600,
+                "new_cases": 136,
+                "total_deaths": 530036,
+                "new_deaths": 1
+            },
+            {
+                "date": "2023-02-07",
+                "total_cases": 44983700,
+                "new_cases": 137,
+                "total_deaths": 530037,
+                "new_deaths": 2
+            },
+            {
+                "date": "2023-02-08",
+                "total_cases": 44983800,
+                "new_cases": 138,
+                "total_deaths": 530038,
+                "new_deaths": 3
+            },
+            {
+                "date": "2023-02-09",
+                "total_cases": 44983900,
+                "new_cases": 139,
+                "total_deaths": 530039,
+                "new_deaths": 1
+            },
+            {
+                "date": "2023-02-10",
+                "total_cases": 44984000,
+                "new_cases": 140,
+                "total_deaths": 530040,
+                "new_deaths": 2
+            },
+            {
+                "date": "2023-02-11",
+                "total_cases": 44984100,
+                "new_cases": 141,
+                "total_deaths": 530041,
+                "new_deaths": 3
+            },
+            {
+                "date": "2023-02-12",
+                "total_cases": 44984200,
+                "new_cases": 142,
+                "total_deaths": 530042,
+                "new_deaths": 1
+            },
+            {
+                "date": "2023-02-13",
+                "total_cases": 44984300,
+                "new_cases": 143,
+                "total_deaths": 530043,
+                "new_deaths": 2
+            },
+            {
+                "date": "2023-02-14",
+                "total_cases": 44984400,
+                "new_cases": 144,
+                "total_deaths": 530044,
+                "new_deaths": 3
+            },
+            {
+                "date": "2023-02-15",
+                "total_cases": 44984500,
+                "new_cases": 145,
+                "total_deaths": 530045,
+                "new_deaths": 1
+            },
+            {
+                "date": "2023-02-16",
+                "total_cases": 44984600,
+                "new_cases": 146,
+                "total_deaths": 530046,
+                "new_deaths": 2
+            },
+            {
+                "date": "2023-02-17",
+                "total_cases": 44984700,
+                "new_cases": 147,
+                "total_deaths": 530047,
+                "new_deaths": 3
+            },
+            {
+                "date": "2023-02-18",
+                "total_cases": 44984800,
+                "new_cases": 148,
+                "total_deaths": 530048,
+                "new_deaths": 1
+            },
+            {
+                "date": "2023-02-19",
+                "total_cases": 44984900,
+                "new_cases": 149,
+                "total_deaths": 530049,
+                "new_deaths": 2
+            },
+            {
+                "date": "2023-02-20",
+                "total_cases": 44985000,
+                "new_cases": 100,
+                "total_deaths": 530050,
+                "new_deaths": 3
+            },
+            {
+                "date": "2023-02-21",
+                "total_cases": 44985100,
+                "new_cases": 101,
+                "total_deaths": 530051,
+                "new_deaths": 1
+            },
+            {
+                "date": "2023-02-22",
+                "total_cases": 44985200,
+                "new_cases": 102,
+                "total_deaths": 530052,
+                "new_deaths": 2
+            },
+            {
+                "date": "2023-02-23",
+                "total_cases": 44985300,
+                "new_cases": 103,
+                "total_deaths": 530053,
+                "new_deaths": 3
+            },
+            {
+                "date": "2023-02-24",
+                "total_cases": 44985400,
+                "new_cases": 104,
+                "total_deaths": 530054,
+                "new_deaths": 1
+            },
+            {
+                "date": "2023-02-25",
+                "total_cases": 44985500,
+                "new_cases": 105,
+                "total_deaths": 530055,
+                "new_deaths": 2
+            },
+            {
+                "date": "2023-02-26",
+                "total_cases": 44985600,
+                "new_cases": 106,
+                "total_deaths": 530056,
+                "new_deaths": 3
+            },
+            {
+                "date": "2023-02-27",
+                "total_cases": 44985700,
+                "new_cases": 107,
+                "total_deaths": 530057,
+                "new_deaths": 1
+            },
+            {
+                "date": "2023-02-28",
+                "total_cases": 44985800,
+                "new_cases": 108,
+                "total_deaths": 530058,
+                "new_deaths": 2
+            },
+            {
+                "date": "2023-03-01",
+                "total_cases": 44985900,
+                "new_cases": 109,
+                "total_deaths": 530059,
+                "new_deaths": 3
+            }
+        ]
+    }
+}
